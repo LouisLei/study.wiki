@@ -27,7 +27,7 @@ jstat(JVM statistics Monitoring)是用于监视虚拟机运行时状态信息的
 
 命令格式
 
-jstat [option] LVMID [interval] [count]
+# jstat [option] LVMID [interval] [count]
 参数
 
 [option] : 操作参数
@@ -192,7 +192,7 @@ jmap不仅能生成dump文件，还阔以查询finalize执行队列、Java堆和
 
 命令格式
 
-jmap [option] LVMID
+# jmap [option] LVMID
 option参数
 
 dump : 生成堆转储快照
@@ -338,7 +338,7 @@ $ jmap -permstat 28920
 
 强制模式。如果指定的pid没有响应，请使用jmap -dump或jmap -histo选项。此模式下，不支持live子选项。
 
-jhat
+# jhat
 jhat(JVM Heap Analysis Tool)命令是与jmap搭配使用，用来分析jmap生成的dump，jhat内置了一个微型的HTTP/HTML服务器，生成dump的分析结果后，可以在浏览器中查看。在此要注意，一般不会直接在服务器上进行分析，因为jhat是一个耗时并且耗费硬件资源的过程，一般把服务器生成的dump文件复制到本地或其他机器上进行分析。
 
 命令格式
@@ -406,7 +406,7 @@ jstack用于生成java虚拟机当前时刻的线程快照。线程快照是当�
 
 命令格式
 
-jstack [option] LVMID
+# jstack [option] LVMID
 option参数
 
 -F : 当正常输出请求不被响应时，强制输出线程堆栈
@@ -453,7 +453,7 @@ jinfo(JVM Configuration info)这个命令作用是实时查看和调整虚拟机
 
 命令格式
 
-jinfo [option] [args] LVMID
+# jinfo [option] [args] LVMID
 option参数
 
 -flag : 输出指定args参数的值
